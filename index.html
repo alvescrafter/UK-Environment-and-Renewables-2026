@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UK Renewables Supply Chain Readiness — 2026 Update</title>
+  <meta name="description" content="Interactive infographic summarising the UK Renewables Deployment Supply Chain Readiness Study (2026 Update), commissioned by DESNZ and conducted by Baringa Partners LLP.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <nav class="sticky-nav" id="stickyNav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">⚡ UK Renewables 2026</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#offshore-wind">Offshore Wind</a></li>
+        <li><a href="#onshore-wind">Onshore Wind</a></li>
+        <li><a href="#solar-pv">Solar PV</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#whats-changed">What's Changed</a></li>
+        <li><a href="#policy">Policy</a></li>
+        <li><a href="#factories">Factories</a></li>
+        <li><a href="#cfd-prices">CfD Prices</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-badge">DESNZ · Baringa Partners LLP</div>
+      <h1 class="hero-title">UK Renewables Deployment<br>Supply Chain Readiness</h1>
+      <p class="hero-subtitle">2026 Update</p>
+      <p class="hero-description">An interactive summary of the supply chain constraints affecting the UK's transition to clean power by 2030. Commissioned by the Department for Energy Security and Net Zero, conducted by Baringa Partners LLP.</p>
+      <div class="hero-target">
+        <span class="hero-target-number" data-target="95">0</span><span class="hero-target-suffix">%</span>
+        <span class="hero-target-label">Low-carbon electricity generation target by 2030</span>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Stats -->
+  <section class="stats-section" id="overview">
+    <div class="container">
+      <h2 class="section-title">Key Numbers</h2>
+      <div class="stats-grid" id="statsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Severity Dashboard -->
+  <section class="severity-section">
+    <div class="container">
+      <h2 class="section-title">Supply Chain Constraint Severity</h2>
+      <p class="section-subtitle">How severe are the supply chain constraints for each renewable technology?</p>
+      <div class="severity-grid" id="severityGrid">
+        <!-- Populated by JS -->
+      </div>
+      <div class="severity-legend">
+        <span class="legend-item"><span class="legend-dot severe"></span> Severe</span>
+        <span class="legend-item"><span class="legend-dot moderate"></span> Moderate</span>
+        <span class="legend-item"><span class="legend-dot low"></span> Low / Improved</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offshore Wind -->
+  <section class="tech-section tech-offshore" id="offshore-wind">
+    <div class="container">
+      <div class="tech-header">
+        <div class="tech-icon offshore-icon">
+          <svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="6" fill="none" stroke="#3b82f6" stroke-width="2"/><line x1="32" y1="8" x2="32" y2="26" stroke="#3b82f6" stroke-width="2"/><line x1="32" y1="38" x2="32" y2="56" stroke="#3b82f6" stroke-width="2"/><line x1="8" y1="32" x2="26" y2="32" stroke="#3b82f6" stroke-width="2"/><line x1="38" y1="32" x2="56" y2="32" stroke="#3b82f6" stroke-width="2"/><path d="M32 26l-8-14" stroke="#3b82f6" stroke-width="2"/><path d="M32 26l8-14" stroke="#3b82f6" stroke-width="2"/><path d="M32 38l-8 14" stroke="#3b82f6" stroke-width="2"/><path d="M32 38l8 14" stroke="#3b82f6" stroke-width="2"/><path d="M26 32l-14-8" stroke="#3b82f6" stroke-width="2"/><path d="M26 32l-14 8" stroke="#3b82f6" stroke-width="2"/><path d="M38 32l14-8" stroke="#3b82f6" stroke-width="2"/><path d="M38 32l14 8" stroke="#3b82f6" stroke-width="2"/></svg>
+        </div>
+        <div>
+          <h2 class="tech-title">Offshore Wind</h2>
+          <span class="severity-badge severe">Most Severe Constraints</span>
+        </div>
+      </div>
+      <p class="tech-summary">The greatest supply chain pressures remain on turbines, floating foundations, HVDC cables, converter stations, installation vessels and ports. Turbine market uncertainty continues with financial strain on OEMs and reduced competition.</p>
+      <div class="component-cards" id="offshoreComponents">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Onshore Wind -->
+  <section class="tech-section tech-onshore" id="onshore-wind">
+    <div class="container">
+      <div class="tech-header">
+        <div class="tech-icon onshore-icon">
+          <svg viewBox="0 0 64 64" width="64" height="64"><path d="M32 56V16" stroke="#22c55e" stroke-width="2.5"/><path d="M32 16l-12 20h24z" fill="none" stroke="#22c55e" stroke-width="2"/><circle cx="32" cy="12" r="3" fill="#22c55e"/><path d="M20 36l-8 4" stroke="#22c55e" stroke-width="1.5"/><path d="M44 36l8 4" stroke="#22c55e" stroke-width="1.5"/></svg>
+        </div>
+        <div>
+          <h2 class="tech-title">Onshore Wind</h2>
+          <span class="severity-badge moderate">Moderate Constraints</span>
+        </div>
+      </div>
+      <p class="tech-summary">Supply chain constraints are generally less acute than offshore wind, though planning consent and grid connections remain greater barriers than component availability. OEM financial pressure may reduce turbine model offerings.</p>
+      <div class="component-cards" id="onshoreComponents">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Solar PV -->
+  <section class="tech-section tech-solar" id="solar-pv">
+    <div class="container">
+      <div class="tech-header">
+        <div class="tech-icon solar-icon">
+          <svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="12" fill="#eab308" stroke="#eab308" stroke-width="2"/><line x1="32" y1="4" x2="32" y2="14" stroke="#eab308" stroke-width="2.5"/><line x1="32" y1="50" x2="32" y2="60" stroke="#eab308" stroke-width="2.5"/><line x1="4" y1="32" x2="14" y2="32" stroke="#eab308" stroke-width="2.5"/><line x1="50" y1="32" x2="60" y2="32" stroke="#eab308" stroke-width="2.5"/><line x1="12" y1="12" x2="19" y2="19" stroke="#eab308" stroke-width="2.5"/><line x1="45" y1="45" x2="52" y2="52" stroke="#eab308" stroke-width="2.5"/><line x1="52" y1="12" x2="45" y2="19" stroke="#eab308" stroke-width="2.5"/><line x1="19" y1="45" x2="12" y2="52" stroke="#eab308" stroke-width="2.5"/></svg>
+        </div>
+        <div>
+          <h2 class="tech-title">Solar PV</h2>
+          <span class="severity-badge low">Lowest Constraints</span>
+        </div>
+      </div>
+      <p class="tech-summary">Solar PV module supply remains broadly sufficient. However, traceability and forced-labour risks in polysilicon supply chains continue to require close attention. Planning and grid connections are also barriers.</p>
+      <div class="component-cards" id="solarComponents">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills — A Cross-Cutting Constraint</h2>
+      <p class="section-subtitle">All renewable energy sectors face skills-related constraints. Shortages remain particularly acute for design and commissioning engineers, project managers, and installation technicians.</p>
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Populated by JS -->
+      </div>
+      <div class="skills-note">
+        <p>There is intense national and international competition for new and experienced hires with these skill sets. The <strong>Clean Energy Jobs Plan</strong> aims to address this by providing greater certainty for employers to invest in skills and training.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Changed -->
+  <section class="changed-section" id="whats-changed">
+    <div class="container">
+      <h2 class="section-title">What's Changed Since 2024</h2>
+      <p class="section-subtitle">Supply chain risks have reduced since 2024, but further action is needed to sustain momentum and deliver at scale.</p>
+      
+      <div class="changed-tabs">
+        <button class="changed-tab active" data-tab="improvements">Supply Availability</button>
+        <button class="changed-tab" data-tab="policy">Policy & Investment</button>
+      </div>
+
+      <div class="changed-content" id="changedContent">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Policy Interventions -->
+  <section class="policy-section" id="policy">
+    <div class="container">
+      <h2 class="section-title">Policy Interventions Since 2024</h2>
+      <p class="section-subtitle">Key UK Government measures reshaping the supply chain outlook</p>
+      <div class="policy-grid" id="policyGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Factory Tracker -->
+  <section class="factory-section" id="factories">
+    <div class="container">
+      <h2 class="section-title">Factory Tracker</h2>
+      <p class="section-subtitle">New and expanded factories since 2024 — the majority have now entered or completed construction</p>
+      <div class="factory-summary">
+        <div class="factory-stat">
+          <span class="factory-number" data-target="6">0</span>
+          <span class="factory-label">New Factories</span>
+        </div>
+        <div class="factory-stat">
+          <span class="factory-number" data-target="8">0</span>
+          <span class="factory-label">Expanded Facilities</span>
+        </div>
+        <div class="factory-stat">
+          <span class="factory-number" data-target="3">0</span>
+          <span class="factory-label">New in the UK</span>
+        </div>
+      </div>
+      <div class="factory-list" id="factoryList">
+        <!-- Populated by JS -->
+      </div>
+      <div class="factory-note">
+        <p>Unlike in the USA, the majority of new and expanded factories announced in the UK and Europe since the last report have now entered or completed construction. Further blade and cable factories have also been announced.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CfD Prices -->
+  <section class="cfd-section" id="cfd-prices">
+    <div class="container">
+      <h2 class="section-title">CfD Allocation Round 7 — Strike Prices</h2>
+      <p class="section-subtitle">Higher Administrative Strike Prices reflect increased input costs and cost of capital (2024 prices)</p>
+      <div class="cfd-chart" id="cfdChart">
+        <!-- Populated by JS -->
+      </div>
+      <div class="cfd-notes">
+        <p><strong>Total Budget:</strong> £1.79bn</p>
+        <p><strong>Capacity-weighted average gap</strong> between AR7 Clearing and Administrative Strike Prices: <strong>18%</strong></p>
+        <p class="cfd-note-prices">All prices in 2024 money</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Supplier Insights -->
+  <section class="insights-section" id="insights">
+    <div class="container">
+      <h2 class="section-title">Supplier Behaviour Insights</h2>
+      <div class="insights-grid" id="insightsGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-source">Data source: <a href="https://www.gov.uk/government/publications/uk-renewables-deployment-supply-chain-readiness-study-2026-update" target="_blank" rel="noopener">UK Renewables Deployment Supply Chain Readiness Study (2026 Update)</a></p>
+        <p class="footer-commissioned">Commissioned by the Department for Energy Security and Net Zero (DESNZ), conducted by Baringa Partners LLP</p>
+        <p class="footer-note">This is an interactive summary for informational purposes. Please refer to the original report for full details.</p>
+      </div>
+      <button class="print-btn" id="printBtn" title="Print / Save as PDF">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        Print / PDF
+      </button>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/infographic.js"></script>
+</body>
+</html>
